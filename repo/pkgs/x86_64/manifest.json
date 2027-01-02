@@ -457,28 +457,28 @@
   },
   "homebrew": {
    "assets": {
-    "homebrew-7.0.25-2.mink.fc45.x86_64.rpm": "homebrew-7.0.25-2.mink.fc45.x86_64.f31d4409.rpm"
+    "homebrew-7.0.26-1.mink.fc45.x86_64.rpm": "homebrew-7.0.26-1.mink.fc45.x86_64.03851fdc.rpm"
    },
    "closure_ok": true,
-   "fingerprint": "1c8f51b4cd16874af78ca27a0cab42105d164480597ce26f345e464d3207f4f6",
+   "fingerprint": "61ce4a8e0fa5b58cc8abb84c0843ba6b4d340c820e1b9e8010039b3aaeb11be5",
    "helpers": 1,
    "links": {},
-   "n": 2,
+   "n": 1,
    "reasons": [
-    "recipe changed"
+    "new upstream version: homebrew 7.0.25 \u2192 7.0.26"
    ],
    "recipe": "59f7fe9fbb128b3c35efebe163733a877f849d5d765e220e68ba21a201e93242",
    "republish": {},
    "rpms": [
     [
      "homebrew",
-     "7.0.25",
+     "7.0.26",
      "x86_64",
      ""
     ]
    ],
    "source": [
-    "git:https://github.com/Homebrew/brew.git@11ce0c0669910957684735e9bcbc0b9682a5625e"
+    "git:https://github.com/Homebrew/brew.git@d032e3849959ce8f936d5ff8a4604c8b485c8a57"
    ]
   },
   "incus": {
